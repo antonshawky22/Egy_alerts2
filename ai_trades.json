@@ -170,7 +170,11 @@
     "entry_price": 11.47,
     "entry_date": "2026-11-23",
     "entry_confidence": 81.43,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 11.11,
+    "exit_date": "2026-11-29",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -3.14
   },
   {
     "symbol": "MCQE",
@@ -300,6 +304,13 @@
     "entry_price": 314.33,
     "entry_date": "2026-11-26",
     "entry_confidence": 75.68,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "ATQA",
+    "entry_price": 9.57,
+    "entry_date": "2026-11-29",
+    "entry_confidence": 70.49,
     "signal_type": "AI_BUY"
   }
 ]
