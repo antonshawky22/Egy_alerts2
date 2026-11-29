@@ -40,7 +40,7 @@
     "entry_price": null
   },
   "SWDY": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 120.36
   },
@@ -65,7 +65,7 @@
     "entry_price": null
   },
   "HRHO": {
-    "trend": "🔛",
+    "trend": "↗️",
     "in_position": false,
     "entry_price": null
   },
@@ -95,7 +95,7 @@
     "entry_price": null
   },
   "RMDA": {
-    "trend": "🔛",
+    "trend": "🔻",
     "in_position": false,
     "entry_price": null
   },
@@ -125,7 +125,7 @@
     "entry_price": null
   },
   "ORHD": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -135,7 +135,7 @@
     "entry_price": 12.32
   },
   "FWRY": {
-    "trend": "🔛",
+    "trend": "🔻",
     "in_position": false,
     "entry_price": null
   },
