@@ -15,7 +15,7 @@
     "entry_price": 12.69
   },
   "ETEL": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 135.01
   },
@@ -90,7 +90,7 @@
     "entry_price": 47.24
   },
   "ELSH": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -120,7 +120,7 @@
     "entry_price": null
   },
   "TMGH": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -135,7 +135,7 @@
     "entry_price": 12.32
   },
   "FWRY": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
