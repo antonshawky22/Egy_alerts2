@@ -25,9 +25,9 @@
     "entry_price": 33.19
   },
   "EFIH": {
-    "trend": "🔛",
-    "in_position": false,
-    "entry_price": null
+    "trend": "↗️",
+    "in_position": true,
+    "entry_price": 24.87
   },
   "ABUK": {
     "trend": "🔻",
