@@ -217,7 +217,11 @@
     "entry_price": 78.06,
     "entry_date": "2026-11-24",
     "entry_confidence": 80.2,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 87.0,
+    "exit_date": "2026-12-01",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 11.45
   },
   {
     "symbol": "EAST",
