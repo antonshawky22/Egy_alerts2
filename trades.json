@@ -636,12 +636,27 @@
     "symbol": "RAYA",
     "entry_trend": "↗️",
     "entry_price": 6.01,
-    "entry_date": "2026-11-24"
+    "entry_date": "2026-11-24",
+    "exit_price": 6.72,
+    "exit_date": "2026-12-01",
+    "profit_pct": 11.81
   },
   {
     "symbol": "EFIH",
     "entry_trend": "↗️",
     "entry_price": 24.87,
     "entry_date": "2026-11-30"
+  },
+  {
+    "symbol": "FWRY",
+    "entry_trend": "↗️",
+    "entry_price": 18.49,
+    "entry_date": "2026-12-01"
+  },
+  {
+    "symbol": "MCQE",
+    "entry_trend": "↗️",
+    "entry_price": 180.65,
+    "entry_date": "2026-12-01"
   }
 ]

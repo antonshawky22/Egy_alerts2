@@ -70,7 +70,7 @@
     "entry_price": null
   },
   "ORWE": {
-    "trend": "🔛",
+    "trend": "🔻",
     "in_position": false,
     "entry_price": null
   },
@@ -101,8 +101,8 @@
   },
   "RAYA": {
     "trend": "🔛",
-    "in_position": true,
-    "entry_price": 6.01
+    "in_position": false,
+    "entry_price": null
   },
   "EEII": {
     "trend": "🔛",
@@ -135,9 +135,9 @@
     "entry_price": 12.32
   },
   "FWRY": {
-    "trend": "🔛",
-    "in_position": false,
-    "entry_price": null
+    "trend": "↗️",
+    "in_position": true,
+    "entry_price": 18.49
   },
   "COMI": {
     "trend": "🔛",
@@ -155,9 +155,9 @@
     "entry_price": null
   },
   "MCQE": {
-    "trend": "🔛",
-    "in_position": false,
-    "entry_price": null
+    "trend": "↗️",
+    "in_position": true,
+    "entry_price": 180.65
   },
   "SKPC": {
     "trend": "🔻",
