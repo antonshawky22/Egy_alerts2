@@ -25,7 +25,7 @@
     "entry_price": 33.19
   },
   "EFIH": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 24.87
   },
@@ -125,7 +125,7 @@
     "entry_price": null
   },
   "ORHD": {
-    "trend": "🔛",
+    "trend": "↗️",
     "in_position": false,
     "entry_price": null
   },
@@ -155,12 +155,12 @@
     "entry_price": null
   },
   "MCQE": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 180.65
   },
   "SKPC": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
