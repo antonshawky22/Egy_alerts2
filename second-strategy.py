@@ -178,7 +178,7 @@ for name, ticker in symbols.items():
     highest_80 = float(df["High"].tail(lookback).max())
     
     run_up_percent = ((highest_80 - lowest_80) / lowest_80) * 100 if lowest_80 > 0 else 0.0
-    safe_to_buy = run_up_percent <= 80.0
+    safe_to_buy = run_up_percent <= 65.0
 
     # فلتر فجوة الهبوط: فحص آخر 3 جلسات متتالية
     gap1 = ((df["Open"].iloc[-1] - df["Close"].iloc[-2]) / df["Close"].iloc[-2]) * 100
@@ -195,17 +195,17 @@ for name, ticker in symbols.items():
     )
     
     buy1 = safe_to_buy and ema_up and no_gap_down and rsi_val <= 50
-    buy2 = safe_to_buy and ema_up and no_gap_down and rsi_val <= 45
-    buy3 = safe_to_buy and ema_up and no_gap_down and rsi_val <= 40
+    buy2 = safe_to_buy and ema_up and no_gap_down and rsi_val <= 40
+    buy3 = safe_to_buy and ema_up and no_gap_down and rsi_val <= 30
 
     # حساب الربح اللحظي الحالي
     profit = 0.0
     if s["avg_price"] > 0:
         profit = ((price - s["avg_price"]) / s["avg_price"]) * 100
 
-    sell1 = s["position"] > 0.30 and rsi_val >= 50 and profit > 15
-    sell2 = 0.30 < s["position"] <= 0.70 and rsi_val >= 66 and profit > 18
-    sell3 = s["position"] > 0.00 and rsi_val >= 77 and profit > 20
+    sell1 = s["position"] > 0.30 and rsi_val >= 50 and profit > 8
+    sell2 = 0.30 < s["position"] <= 0.70 and rsi_val >= 62 and profit > 12
+    sell3 = s["position"] > 0.00 and rsi_val >= 70 and profit > 16
     action = None
 
     if name not in trades_history:
@@ -239,7 +239,7 @@ for name, ticker in symbols.items():
         }
         trades_history[name].append(new_trade)
 
-    elif 0.32 < s["position"] < 0.5 and buy2 and price < s["avg_price"] * 0.90:
+    elif 0.32 < s["position"] < 0.5 and buy2 and price < s["avg_price"] * 0.92:
         old_pos = s["position"]
         s["position"] = 0.66
         s["avg_price"] = update_avg(s["avg_price"], old_pos, price, s["position"])
@@ -251,7 +251,7 @@ for name, ticker in symbols.items():
             active_trade["second_entry"] = f"{current_date} with price {price:.2f}"
             active_trade["last_totally_average_price"] = round(s["avg_price"], 2)
 
-    elif 0.65 < s["position"] < 1 and buy3 and price < s["avg_price"] * 0.85:
+    elif 0.65 < s["position"] < 1 and buy3 and price < s["avg_price"] * 0.89:
         old_pos = s["position"]
         s["position"] = 1.0
         s["avg_price"] = update_avg(s["avg_price"], old_pos, price, s["position"])
@@ -273,14 +273,14 @@ for name, ticker in symbols.items():
 
         stop_triggered = False
 
-        if s["position"] <= 0.33 and profit <= -18:
+        if s["position"] <= 0.33 and profit <= -12:
             stop_triggered = True
-        elif s["position"] <= 0.66 and profit <= -17:
+        elif s["position"] <= 0.66 and profit <= -11:
             stop_triggered = True
-        elif s["position"] == 1.0 and profit <= -13:
+        elif s["position"] == 1.0 and profit <= -10:
             stop_triggered = True
 
-        if s["peak_profit"] > 36 and (s["peak_profit"] - profit) >= 11:
+        if s["peak_profit"] > 20 and (s["peak_profit"] - profit) >= 7:
             stop_triggered = True
 
         # دالة مساعدة لحساب إجمالي الربح الموزون
