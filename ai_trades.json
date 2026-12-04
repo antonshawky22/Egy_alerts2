@@ -192,14 +192,22 @@
     "entry_price": 14.18,
     "entry_date": "2026-11-23",
     "entry_confidence": 75.4,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 14.77,
+    "exit_date": "2026-12-04",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 4.16
   },
   {
     "symbol": "EGAL",
     "entry_price": 301.97,
     "entry_date": "2026-11-23",
     "entry_confidence": 71.35,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 296.51,
+    "exit_date": "2026-12-04",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": -1.81
   },
   {
     "symbol": "NIPH",
@@ -257,7 +265,11 @@
     "entry_price": 11.9,
     "entry_date": "2026-11-25",
     "entry_confidence": 73.8,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 11.79,
+    "exit_date": "2026-12-04",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": -0.92
   },
   {
     "symbol": "EMFD",
@@ -328,7 +340,11 @@
     "entry_price": 314.33,
     "entry_date": "2026-11-26",
     "entry_confidence": 75.68,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 315.65,
+    "exit_date": "2026-12-04",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 0.42
   },
   {
     "symbol": "ATQA",
