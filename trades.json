@@ -534,7 +534,10 @@
     "symbol": "EAST",
     "entry_trend": "↗️",
     "entry_price": 33.19,
-    "entry_date": "2026-11-04"
+    "entry_date": "2026-11-04",
+    "exit_price": 33.77,
+    "exit_date": "2026-12-04",
+    "profit_pct": 1.75
   },
   {
     "symbol": "GBCO",
@@ -558,13 +561,19 @@
     "symbol": "SWDY",
     "entry_trend": "↗️",
     "entry_price": 120.36,
-    "entry_date": "2026-11-09"
+    "entry_date": "2026-11-09",
+    "exit_price": 116.0,
+    "exit_date": "2026-12-04",
+    "profit_pct": -3.62
   },
   {
     "symbol": "SUGR",
     "entry_trend": "🔛",
     "entry_price": 47.24,
-    "entry_date": "2026-11-09"
+    "entry_date": "2026-11-09",
+    "exit_price": 50.8,
+    "exit_date": "2026-12-04",
+    "profit_pct": 7.54
   },
   {
     "symbol": "ADIB",
@@ -579,7 +588,10 @@
     "symbol": "EMFD",
     "entry_trend": "↗️",
     "entry_price": 12.69,
-    "entry_date": "2026-11-12"
+    "entry_date": "2026-11-12",
+    "exit_price": 12.8,
+    "exit_date": "2026-12-04",
+    "profit_pct": 0.87
   },
   {
     "symbol": "RMDA",
@@ -594,19 +606,28 @@
     "symbol": "ETEL",
     "entry_trend": "↗️",
     "entry_price": 135.01,
-    "entry_date": "2026-11-15"
+    "entry_date": "2026-11-15",
+    "exit_price": 130.72,
+    "exit_date": "2026-12-04",
+    "profit_pct": -3.18
   },
   {
     "symbol": "COMI",
     "entry_trend": "↗️",
     "entry_price": 128.82,
-    "entry_date": "2026-11-16"
+    "entry_date": "2026-11-16",
+    "exit_price": 126.0,
+    "exit_date": "2026-12-04",
+    "profit_pct": -2.19
   },
   {
     "symbol": "EEII",
     "entry_trend": "↗️",
     "entry_price": 2.0,
-    "entry_date": "2026-11-18"
+    "entry_date": "2026-11-18",
+    "exit_price": 2.04,
+    "exit_date": "2026-12-04",
+    "profit_pct": 2.0
   },
   {
     "symbol": "NIPH",
@@ -630,7 +651,10 @@
     "symbol": "AMOC",
     "entry_trend": "🔛",
     "entry_price": 12.32,
-    "entry_date": "2026-11-24"
+    "entry_date": "2026-11-24",
+    "exit_price": 11.79,
+    "exit_date": "2026-12-04",
+    "profit_pct": -4.3
   },
   {
     "symbol": "RAYA",
@@ -645,18 +669,27 @@
     "symbol": "EFIH",
     "entry_trend": "↗️",
     "entry_price": 24.87,
-    "entry_date": "2026-11-30"
+    "entry_date": "2026-11-30",
+    "exit_price": 24.0,
+    "exit_date": "2026-12-04",
+    "profit_pct": -3.5
   },
   {
     "symbol": "FWRY",
     "entry_trend": "↗️",
     "entry_price": 18.49,
-    "entry_date": "2026-12-01"
+    "entry_date": "2026-12-01",
+    "exit_price": 17.9,
+    "exit_date": "2026-12-04",
+    "profit_pct": -3.19
   },
   {
     "symbol": "MCQE",
     "entry_trend": "↗️",
     "entry_price": 180.65,
-    "entry_date": "2026-12-01"
+    "entry_date": "2026-12-01",
+    "exit_price": 179.7,
+    "exit_date": "2026-12-04",
+    "profit_pct": -0.53
   }
 ]
