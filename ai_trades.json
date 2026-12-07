@@ -33,7 +33,11 @@
     "entry_price": 10.05,
     "entry_date": "2026-11-23",
     "entry_confidence": 73.89,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 10.4,
+    "exit_date": "2026-12-07",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 3.48
   },
   {
     "symbol": "ATQA",
@@ -106,7 +110,11 @@
     "entry_price": 10.5,
     "entry_date": "2026-11-23",
     "entry_confidence": 73.98,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 10.73,
+    "exit_date": "2026-12-07",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 2.19
   },
   {
     "symbol": "RMDA",
@@ -157,7 +165,11 @@
     "entry_price": 21.6,
     "entry_date": "2026-11-23",
     "entry_confidence": 81.8,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 21.6,
+    "exit_date": "2026-12-07",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 0.0
   },
   {
     "symbol": "ORHD",
@@ -298,7 +310,11 @@
     "entry_price": 26.98,
     "entry_date": "2026-11-26",
     "entry_confidence": 70.26,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 27.3,
+    "exit_date": "2026-12-07",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 1.19
   },
   {
     "symbol": "ORWE",
@@ -323,7 +339,11 @@
     "entry_price": 6.06,
     "entry_date": "2026-11-26",
     "entry_confidence": 80.63,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 6.41,
+    "exit_date": "2026-12-07",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 5.78
   },
   {
     "symbol": "MPCO",
@@ -384,6 +404,10 @@
     "entry_price": 255.02,
     "entry_date": "2026-12-06",
     "entry_confidence": 70.61,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 259.45,
+    "exit_date": "2026-12-07",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 1.74
   }
 ]
