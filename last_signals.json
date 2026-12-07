@@ -5,27 +5,27 @@
     "entry_price": null
   },
   "OLFI": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
   "EMFD": {
-    "trend": "🔻",
+    "trend": "↗️",
     "in_position": false,
     "entry_price": null
   },
   "ETEL": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
   "EAST": {
-    "trend": "🔻",
+    "trend": "↗️",
     "in_position": false,
     "entry_price": null
   },
   "EFIH": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -40,7 +40,7 @@
     "entry_price": null
   },
   "SWDY": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -65,7 +65,7 @@
     "entry_price": null
   },
   "HRHO": {
-    "trend": "🔻",
+    "trend": "↗️",
     "in_position": false,
     "entry_price": null
   },
@@ -85,12 +85,12 @@
     "entry_price": null
   },
   "SUGR": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
   "ELSH": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -100,17 +100,17 @@
     "entry_price": null
   },
   "RAYA": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
   "EEII": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
   "MPCO": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -120,32 +120,32 @@
     "entry_price": null
   },
   "TMGH": {
-    "trend": "🔻",
+    "trend": "↗️",
     "in_position": false,
     "entry_price": null
   },
   "ORHD": {
-    "trend": "🔻",
-    "in_position": false,
-    "entry_price": null
+    "trend": "↗️",
+    "in_position": true,
+    "entry_price": 11.22
   },
   "AMOC": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
   "FWRY": {
-    "trend": "🔻",
-    "in_position": false,
-    "entry_price": null
+    "trend": "↗️",
+    "in_position": true,
+    "entry_price": 18.77
   },
   "COMI": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
   "ADIB": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -155,7 +155,7 @@
     "entry_price": null
   },
   "MCQE": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -165,7 +165,7 @@
     "entry_price": null
   },
   "EGAL": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
@@ -175,7 +175,7 @@
     "entry_price": null
   },
   "MPCI": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   }
