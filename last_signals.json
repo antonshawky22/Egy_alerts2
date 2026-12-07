@@ -11,8 +11,8 @@
   },
   "EMFD": {
     "trend": "↗️",
-    "in_position": false,
-    "entry_price": null
+    "in_position": true,
+    "entry_price": 12.85
   },
   "ETEL": {
     "trend": "🔛",
@@ -21,8 +21,8 @@
   },
   "EAST": {
     "trend": "↗️",
-    "in_position": false,
-    "entry_price": null
+    "in_position": true,
+    "entry_price": 33.5
   },
   "EFIH": {
     "trend": "🔛",
@@ -140,9 +140,9 @@
     "entry_price": 18.77
   },
   "COMI": {
-    "trend": "🔛",
-    "in_position": false,
-    "entry_price": null
+    "trend": "↗️",
+    "in_position": true,
+    "entry_price": 126.89
   },
   "ADIB": {
     "trend": "🔛",

@@ -703,5 +703,23 @@
     "entry_trend": "↗️",
     "entry_price": 18.77,
     "entry_date": "2026-12-07"
+  },
+  {
+    "symbol": "EMFD",
+    "entry_trend": "↗️",
+    "entry_price": 12.85,
+    "entry_date": "2026-12-07"
+  },
+  {
+    "symbol": "EAST",
+    "entry_trend": "↗️",
+    "entry_price": 33.5,
+    "entry_date": "2026-12-07"
+  },
+  {
+    "symbol": "COMI",
+    "entry_trend": "↗️",
+    "entry_price": 126.89,
+    "entry_date": "2026-12-07"
   }
 ]
