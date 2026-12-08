@@ -130,7 +130,7 @@
     "entry_price": 11.22
   },
   "AMOC": {
-    "trend": "🔛",
+    "trend": "🔻",
     "in_position": false,
     "entry_price": null
   },
@@ -140,7 +140,7 @@
     "entry_price": 18.77
   },
   "COMI": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 126.89
   },
