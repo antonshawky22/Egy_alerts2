@@ -263,7 +263,11 @@
     "entry_price": 49.68,
     "entry_date": "2026-11-25",
     "entry_confidence": 76.49,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 55.14,
+    "exit_date": "2026-12-08",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 10.99
   },
   {
     "symbol": "EEII",
@@ -379,7 +383,11 @@
     "entry_price": 9.57,
     "entry_date": "2026-11-29",
     "entry_confidence": 70.49,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 9.73,
+    "exit_date": "2026-12-08",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 1.67
   },
   {
     "symbol": "PHDC",
