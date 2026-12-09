@@ -176,7 +176,11 @@
     "entry_price": 10.0,
     "entry_date": "2026-11-23",
     "entry_confidence": 77.39,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 10.72,
+    "exit_date": "2026-12-09",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 7.2
   },
   {
     "symbol": "ADIB",
@@ -296,7 +300,11 @@
     "entry_price": 12.25,
     "entry_date": "2026-11-26",
     "entry_confidence": 80.53,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 12.4,
+    "exit_date": "2026-12-09",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 1.22
   },
   {
     "symbol": "EFIH",
@@ -417,5 +425,54 @@
     "exit_date": "2026-12-07",
     "exit_reason": "AI_Model_Inversion",
     "profit_pct": 1.74
+  },
+  {
+    "symbol": "ABUK",
+    "entry_price": 68.12,
+    "entry_date": "2026-12-09",
+    "entry_confidence": 70.87,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "JUFO",
+    "entry_price": 21.77,
+    "entry_date": "2026-12-09",
+    "entry_confidence": 71.6,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "DSCW",
+    "entry_price": 1.39,
+    "entry_date": "2026-12-09",
+    "entry_confidence": 76.97,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "ELSH",
+    "entry_price": 10.67,
+    "entry_date": "2026-12-09",
+    "entry_confidence": 73.58,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "RAYA",
+    "entry_price": 6.35,
+    "entry_date": "2026-12-09",
+    "entry_confidence": 72.34,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "GBCO",
+    "entry_price": 20.4,
+    "entry_date": "2026-12-09",
+    "entry_confidence": 77.02,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "PHDC",
+    "entry_price": 11.3,
+    "entry_date": "2026-12-09",
+    "entry_confidence": 73.26,
+    "signal_type": "AI_BUY"
   }
 ]
