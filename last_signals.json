@@ -10,7 +10,7 @@
     "entry_price": null
   },
   "EMFD": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 12.85
   },
@@ -110,7 +110,7 @@
     "entry_price": null
   },
   "MPCO": {
-    "trend": "🔛",
+    "trend": "↗️",
     "in_position": false,
     "entry_price": null
   },
@@ -125,7 +125,7 @@
     "entry_price": null
   },
   "ORHD": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 11.22
   },
