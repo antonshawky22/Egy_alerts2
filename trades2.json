@@ -29,6 +29,19 @@
       "exit_price": 14.38,
       "exit_date": "2026-09-03",
       "profit_pct": 22.49
+    },
+    {
+      "symbol": "EMFD",
+      "cycle": 2,
+      "status": "OPEN",
+      "first_entry": "2026-12-09 with price 12.40",
+      "second_entry": null,
+      "third_entry": null,
+      "last_totally_average_price": 12.4,
+      "exits": [],
+      "exit_price": null,
+      "exit_date": null,
+      "profit_pct": null
     }
   ],
   "ETEL": [

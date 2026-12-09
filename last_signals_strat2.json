@@ -8,8 +8,8 @@
   },
   "EMFD": {
     "cycle": 2,
-    "position": 0.0,
-    "avg_price": 0.0,
+    "position": 0.33,
+    "avg_price": 12.4,
     "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
@@ -17,7 +17,7 @@
     "cycle": 1,
     "position": 0.33,
     "avg_price": 134.0,
-    "peak_profit": 0.5597014925373134,
+    "peak_profit": 2.977611940298514,
     "realized_pnl_tracker": []
   },
   "EAST": {
