@@ -205,7 +205,11 @@
     "entry_price": 174.18,
     "entry_date": "2026-11-23",
     "entry_confidence": 76.58,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 174.1,
+    "exit_date": "2026-12-10",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -0.05
   },
   {
     "symbol": "SKPC",
@@ -473,6 +477,34 @@
     "entry_price": 11.3,
     "entry_date": "2026-12-09",
     "entry_confidence": 73.26,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "ATQA",
+    "entry_price": 9.68,
+    "entry_date": "2026-12-10",
+    "entry_confidence": 73.07,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "ORWE",
+    "entry_price": 23.49,
+    "entry_date": "2026-12-10",
+    "entry_confidence": 74.04,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "EGAL",
+    "entry_price": 288.19,
+    "entry_date": "2026-12-10",
+    "entry_confidence": 70.03,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "NIPH",
+    "entry_price": 242.45,
+    "entry_date": "2026-12-10",
+    "entry_confidence": 80.83,
     "signal_type": "AI_BUY"
   }
 ]
