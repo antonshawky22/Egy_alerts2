@@ -165,6 +165,19 @@
       "exit_price": 26.01,
       "exit_date": "2026-08-19",
       "profit_pct": -2.44
+    },
+    {
+      "symbol": "HRHO",
+      "cycle": 2,
+      "status": "OPEN",
+      "first_entry": "2026-12-13 with price 25.16",
+      "second_entry": null,
+      "third_entry": null,
+      "last_totally_average_price": 25.16,
+      "exits": [],
+      "exit_price": null,
+      "exit_date": null,
+      "profit_pct": null
     }
   ],
   "ORWE": [
@@ -334,15 +347,15 @@
     {
       "symbol": "AMOC",
       "cycle": 1,
-      "status": "OPEN",
+      "status": "CLOSED",
       "first_entry": "2026-11-23 with price 12.56",
       "second_entry": null,
       "third_entry": null,
       "last_totally_average_price": 12.56,
       "exits": [],
-      "exit_price": null,
-      "exit_date": null,
-      "profit_pct": null
+      "exit_price": 11.03,
+      "exit_date": "2026-12-13",
+      "profit_pct": -12.18
     }
   ],
   "FWRY": [
@@ -379,15 +392,15 @@
     {
       "symbol": "ADIB",
       "cycle": 1,
-      "status": "OPEN",
+      "status": "CLOSED",
       "first_entry": "2026-09-08 with price 52.01",
       "second_entry": null,
       "third_entry": null,
       "last_totally_average_price": 52.01,
       "exits": [],
-      "exit_price": null,
-      "exit_date": null,
-      "profit_pct": null
+      "exit_price": 46.0,
+      "exit_date": "2026-12-13",
+      "profit_pct": -11.56
     }
   ],
   "PHDC": [

@@ -78,8 +78,8 @@
   },
   "HRHO": {
     "cycle": 2,
-    "position": 0.0,
-    "avg_price": 0.0,
+    "position": 0.33,
+    "avg_price": 25.16,
     "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
@@ -168,9 +168,9 @@
     "realized_pnl_tracker": []
   },
   "AMOC": {
-    "cycle": 1,
-    "position": 0.33,
-    "avg_price": 12.56,
+    "cycle": 2,
+    "position": 0.0,
+    "avg_price": 0.0,
     "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
@@ -189,10 +189,10 @@
     "realized_pnl_tracker": []
   },
   "ADIB": {
-    "cycle": 1,
-    "position": 0.33,
-    "avg_price": 52.01,
-    "peak_profit": 3.8261872716785272,
+    "cycle": 2,
+    "position": 0.0,
+    "avg_price": 0.0,
+    "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
   "PHDC": {
