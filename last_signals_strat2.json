@@ -22,8 +22,8 @@
   },
   "EAST": {
     "cycle": 1,
-    "position": 0.0,
-    "avg_price": 0.0,
+    "position": 0.33,
+    "avg_price": 33.29,
     "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
@@ -84,10 +84,10 @@
     "realized_pnl_tracker": []
   },
   "ORWE": {
-    "cycle": 1,
-    "position": 0.33,
-    "avg_price": 25.36,
-    "peak_profit": 14.471608832807577,
+    "cycle": 2,
+    "position": 0.0,
+    "avg_price": 0.0,
+    "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
   "JUFO": {
@@ -119,10 +119,10 @@
     "realized_pnl_tracker": []
   },
   "RMDA": {
-    "cycle": 1,
-    "position": 0.66,
-    "avg_price": 5.6049999999999995,
-    "peak_profit": 1.1666666666666714,
+    "cycle": 2,
+    "position": 0.0,
+    "avg_price": 0.0,
+    "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
   "RAYA": {
@@ -133,10 +133,10 @@
     "realized_pnl_tracker": []
   },
   "EEII": {
-    "cycle": 1,
-    "position": 0.66,
-    "avg_price": 2.23,
-    "peak_profit": 5.381165919282516,
+    "cycle": 2,
+    "position": 0.0,
+    "avg_price": 0.0,
+    "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
   "MPCO": {
