@@ -429,7 +429,11 @@
     "entry_price": 6.63,
     "entry_date": "2026-12-06",
     "entry_confidence": 77.13,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 6.63,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 0.0
   },
   {
     "symbol": "NIPH",
@@ -468,21 +472,33 @@
     "entry_price": 10.67,
     "entry_date": "2026-12-09",
     "entry_confidence": 73.58,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 9.8,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -8.15
   },
   {
     "symbol": "RAYA",
     "entry_price": 6.35,
     "entry_date": "2026-12-09",
     "entry_confidence": 72.34,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 5.9,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -7.09
   },
   {
     "symbol": "GBCO",
     "entry_price": 20.4,
     "entry_date": "2026-12-09",
     "entry_confidence": 77.02,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 19.29,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -5.44
   },
   {
     "symbol": "PHDC",
@@ -496,7 +512,11 @@
     "entry_price": 9.68,
     "entry_date": "2026-12-10",
     "entry_confidence": 73.07,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 9.14,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -5.58
   },
   {
     "symbol": "ORWE",
@@ -517,7 +537,11 @@
     "entry_price": 242.45,
     "entry_date": "2026-12-10",
     "entry_confidence": 80.83,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 218.0,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -10.08
   },
   {
     "symbol": "EFIH",
@@ -545,7 +569,11 @@
     "entry_price": 10.45,
     "entry_date": "2026-12-13",
     "entry_confidence": 71.97,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 10.0,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -4.31
   },
   {
     "symbol": "AMOC",
@@ -566,6 +594,52 @@
     "entry_price": 307.15,
     "entry_date": "2026-12-13",
     "entry_confidence": 77.13,
+    "signal_type": "AI_BUY",
+    "exit_price": 285.02,
+    "exit_date": "2026-12-14",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -7.2
+  },
+  {
+    "symbol": "OLFI",
+    "entry_price": 19.07,
+    "entry_date": "2026-12-14",
+    "entry_confidence": 75.94,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "EMFD",
+    "entry_price": 12.36,
+    "entry_date": "2026-12-14",
+    "entry_confidence": 70.09,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "OIH",
+    "entry_price": 1.47,
+    "entry_date": "2026-12-14",
+    "entry_confidence": 83.72,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "SWDY",
+    "entry_price": 107.55,
+    "entry_date": "2026-12-14",
+    "entry_confidence": 75.17,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "RMDA",
+    "entry_price": 4.85,
+    "entry_date": "2026-12-14",
+    "entry_confidence": 84.55,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "TMGH",
+    "entry_price": 84.01,
+    "entry_date": "2026-12-14",
+    "entry_confidence": 73.18,
     "signal_type": "AI_BUY"
   }
 ]
