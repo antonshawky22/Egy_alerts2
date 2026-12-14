@@ -696,7 +696,10 @@
     "symbol": "ORHD",
     "entry_trend": "↗️",
     "entry_price": 11.22,
-    "entry_date": "2026-12-07"
+    "entry_date": "2026-12-07",
+    "exit_price": 10.0,
+    "exit_date": "2026-12-14",
+    "profit_pct": -10.87
   },
   {
     "symbol": "FWRY",
@@ -721,5 +724,11 @@
     "entry_trend": "↗️",
     "entry_price": 126.89,
     "entry_date": "2026-12-07"
+  },
+  {
+    "symbol": "EGAL",
+    "entry_trend": "🔛",
+    "entry_price": 277.05,
+    "entry_date": "2026-12-14"
   }
 ]
