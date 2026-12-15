@@ -24,7 +24,7 @@
     "cycle": 1,
     "position": 0.33,
     "avg_price": 33.29,
-    "peak_profit": 0.0,
+    "peak_profit": 2.1327726043857043,
     "realized_pnl_tracker": []
   },
   "EFIH": {
@@ -80,7 +80,7 @@
     "cycle": 2,
     "position": 0.33,
     "avg_price": 25.16,
-    "peak_profit": 0.0,
+    "peak_profit": 0.31796502384737,
     "realized_pnl_tracker": []
   },
   "ORWE": {
@@ -106,8 +106,8 @@
   },
   "SUGR": {
     "cycle": 1,
-    "position": 0.0,
-    "avg_price": 0.0,
+    "position": 0.33,
+    "avg_price": 52.07,
     "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },

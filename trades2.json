@@ -252,7 +252,21 @@
       "profit_pct": -19.9
     }
   ],
-  "SUGR": [],
+  "SUGR": [
+    {
+      "symbol": "SUGR",
+      "cycle": 1,
+      "status": "OPEN",
+      "first_entry": "2026-12-15 with price 52.07",
+      "second_entry": null,
+      "third_entry": null,
+      "last_totally_average_price": 52.07,
+      "exits": [],
+      "exit_price": null,
+      "exit_date": null,
+      "profit_pct": null
+    }
+  ],
   "ELSH": [],
   "RMDA": [
     {
