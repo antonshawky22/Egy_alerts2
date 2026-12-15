@@ -136,8 +136,8 @@
   },
   "FWRY": {
     "trend": "🔛",
-    "in_position": true,
-    "entry_price": 18.77
+    "in_position": false,
+    "entry_price": null
   },
   "COMI": {
     "trend": "🔛",
@@ -160,7 +160,7 @@
     "entry_price": null
   },
   "SKPC": {
-    "trend": "🔻",
+    "trend": "🔛",
     "in_position": false,
     "entry_price": null
   },
