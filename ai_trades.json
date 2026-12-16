@@ -458,7 +458,11 @@
     "entry_price": 21.77,
     "entry_date": "2026-12-09",
     "entry_confidence": 71.6,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 20.3,
+    "exit_date": "2026-12-15",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -6.75
   },
   {
     "symbol": "DSCW",
@@ -523,14 +527,22 @@
     "entry_price": 23.49,
     "entry_date": "2026-12-10",
     "entry_confidence": 74.04,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 22.31,
+    "exit_date": "2026-12-15",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -5.02
   },
   {
     "symbol": "EGAL",
     "entry_price": 288.19,
     "entry_date": "2026-12-10",
     "entry_confidence": 70.03,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 271.15,
+    "exit_date": "2026-12-15",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": -5.91
   },
   {
     "symbol": "NIPH",
@@ -640,6 +652,69 @@
     "entry_price": 84.01,
     "entry_date": "2026-12-14",
     "entry_confidence": 73.18,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "ATQA",
+    "entry_price": 9.2,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 78.59,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "MTIE",
+    "entry_price": 6.7,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 74.06,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "SUGR",
+    "entry_price": 52.07,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 71.58,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "ELSH",
+    "entry_price": 9.8,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 84.65,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "RAYA",
+    "entry_price": 5.76,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 82.51,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "GBCO",
+    "entry_price": 18.73,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 83.32,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "ORHD",
+    "entry_price": 10.15,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 75.45,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "NIPH",
+    "entry_price": 224.0,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 86.79,
+    "signal_type": "AI_BUY"
+  },
+  {
+    "symbol": "MPCI",
+    "entry_price": 289.22,
+    "entry_date": "2026-12-15",
+    "entry_confidence": 85.89,
     "signal_type": "AI_BUY"
   }
 ]
