@@ -714,24 +714,36 @@
     "symbol": "EMFD",
     "entry_trend": "↗️",
     "entry_price": 12.85,
-    "entry_date": "2026-12-07"
+    "entry_date": "2026-12-07",
+    "exit_price": 12.0,
+    "exit_date": "2026-12-16",
+    "profit_pct": -6.61
   },
   {
     "symbol": "EAST",
     "entry_trend": "↗️",
     "entry_price": 33.5,
-    "entry_date": "2026-12-07"
+    "entry_date": "2026-12-07",
+    "exit_price": 33.43,
+    "exit_date": "2026-12-16",
+    "profit_pct": -0.21
   },
   {
     "symbol": "COMI",
     "entry_trend": "↗️",
     "entry_price": 126.89,
-    "entry_date": "2026-12-07"
+    "entry_date": "2026-12-07",
+    "exit_price": 122.65,
+    "exit_date": "2026-12-16",
+    "profit_pct": -3.34
   },
   {
     "symbol": "EGAL",
     "entry_trend": "🔛",
     "entry_price": 277.05,
-    "entry_date": "2026-12-14"
+    "entry_date": "2026-12-14",
+    "exit_price": 269.1,
+    "exit_date": "2026-12-16",
+    "profit_pct": -2.87
   }
 ]
