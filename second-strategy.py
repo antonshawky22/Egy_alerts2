@@ -178,7 +178,7 @@ for name, ticker in symbols.items():
     highest_80 = float(df["High"].tail(lookback).max())
     
     run_up_percent = ((highest_80 - lowest_80) / lowest_80) * 100 if lowest_80 > 0 else 0.0
-    safe_to_buy = run_up_percent <= 65.0
+    safe_to_buy = run_up_percent <= 50.0
 
     # فلتر فجوة الهبوط: فحص آخر 3 جلسات متتالية
     gap1 = ((df["Open"].iloc[-1] - df["Close"].iloc[-2]) / df["Close"].iloc[-2]) * 100
@@ -190,7 +190,7 @@ for name, ticker in symbols.items():
     ema_up = (
         df["EMA100"].iloc[-1] > df["EMA100"].iloc[-5]
         and df["EMA100"].iloc[-5] > df["EMA100"].iloc[-10]
-        and df["EMA100"].iloc[-1] > df["EMA100"].iloc[-10] * 1.002
+        and df["EMA100"].iloc[-1] > df["EMA100"].iloc[-10] * 1.001
         and price <= df["EMA100"].iloc[-1] * 1.07
     )
     
@@ -273,9 +273,9 @@ for name, ticker in symbols.items():
 
         stop_triggered = False
 
-        if s["position"] <= 0.33 and profit <= -12:
+        if s["position"] <= 0.33 and profit <= -17:
             stop_triggered = True
-        elif s["position"] <= 0.66 and profit <= -11:
+        elif s["position"] <= 0.66 and profit <= -15:
             stop_triggered = True
         elif s["position"] == 1.0 and profit <= -10:
             stop_triggered = True
