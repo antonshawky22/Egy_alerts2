@@ -48,15 +48,17 @@
     {
       "symbol": "ETEL",
       "cycle": 1,
-      "status": "OPEN",
+      "status": "CLOSED",
       "first_entry": "2026-11-30 with price 134.00",
       "second_entry": null,
       "third_entry": null,
       "last_totally_average_price": 134.0,
-      "exits": [],
-      "exit_price": null,
-      "exit_date": null,
-      "profit_pct": null
+      "exits": [
+        "2026-12-20: Sold 33% at price 144.85 (Profit: +8.10%)"
+      ],
+      "exit_price": 144.85,
+      "exit_date": "2026-12-20",
+      "profit_pct": 8.1
     }
   ],
   "EAST": [

@@ -14,10 +14,10 @@
     "realized_pnl_tracker": []
   },
   "ETEL": {
-    "cycle": 1,
-    "position": 0.33,
-    "avg_price": 134.0,
-    "peak_profit": 6.7164179104477615,
+    "cycle": 2,
+    "position": 0.0,
+    "avg_price": 0.0,
+    "peak_profit": 0.0,
     "realized_pnl_tracker": []
   },
   "EAST": {
@@ -108,7 +108,7 @@
     "cycle": 1,
     "position": 0.33,
     "avg_price": 52.07,
-    "peak_profit": 0.0,
+    "peak_profit": 2.6502784712886545,
     "realized_pnl_tracker": []
   },
   "ELSH": {
