@@ -676,7 +676,11 @@
     "entry_price": 84.01,
     "entry_date": "2026-12-14",
     "entry_confidence": 73.18,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 84.99,
+    "exit_date": "2026-12-20",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 1.17
   },
   {
     "symbol": "ATQA",
