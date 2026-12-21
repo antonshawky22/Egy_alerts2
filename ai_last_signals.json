@@ -3,272 +3,272 @@
     "in_position": true,
     "entry_price": 19.07,
     "highest_price": 19.2,
-    "last_prediction": 0.5850831866264343,
-    "last_price": 19.08,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.5773642063140869,
+    "last_price": 18.76,
+    "last_date": "2026-12-21"
   },
   "EMFD": {
     "in_position": true,
     "entry_price": 12.36,
     "highest_price": 12.39,
-    "last_prediction": 0.6360796093940735,
-    "last_price": 12.18,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.5908944606781006,
+    "last_price": 12.05,
+    "last_date": "2026-12-21"
   },
   "ETEL": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.4747970402240753,
-    "last_price": 143.6,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.4812772274017334,
+    "last_price": 143.5,
+    "last_date": "2026-12-21"
   },
   "EAST": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.43337658047676086,
-    "last_price": 33.41,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.3676496148109436,
+    "last_price": 33.44,
+    "last_date": "2026-12-21"
   },
   "EFIH": {
     "in_position": true,
     "entry_price": 23.1,
     "highest_price": 24.99,
-    "last_prediction": 0.6693904399871826,
-    "last_price": 24.09,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.6331844329833984,
+    "last_price": 24.0,
+    "last_date": "2026-12-21"
   },
   "ABUK": {
     "in_position": true,
     "entry_price": 68.12,
-    "highest_price": 69.8,
-    "last_prediction": 0.7114290595054626,
-    "last_price": 69.53,
-    "last_date": "2026-12-20"
+    "highest_price": 70.35,
+    "last_prediction": 0.6959339380264282,
+    "last_price": 69.21,
+    "last_date": "2026-12-21"
   },
   "OIH": {
     "in_position": true,
     "entry_price": 1.47,
     "highest_price": 1.51,
-    "last_prediction": 0.6955254673957825,
-    "last_price": 1.45,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.7377281188964844,
+    "last_price": 1.47,
+    "last_date": "2026-12-21"
   },
   "SWDY": {
     "in_position": true,
     "entry_price": 108.01,
-    "highest_price": 112.99,
-    "last_prediction": 0.5322993993759155,
-    "last_price": 112.13,
-    "last_date": "2026-12-20"
+    "highest_price": 114.0,
+    "last_prediction": 0.5581161975860596,
+    "last_price": 110.0,
+    "last_date": "2026-12-21"
   },
   "ISPH": {
     "in_position": true,
     "entry_price": 9.09,
-    "highest_price": 9.39,
-    "last_prediction": 0.6944705843925476,
-    "last_price": 9.3,
-    "last_date": "2026-12-20"
+    "highest_price": 9.55,
+    "last_prediction": 0.6887441277503967,
+    "last_price": 9.39,
+    "last_date": "2026-12-21"
   },
   "ATQA": {
     "in_position": true,
     "entry_price": 9.2,
     "highest_price": 9.3,
-    "last_prediction": 0.7023529410362244,
-    "last_price": 9.19,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.7321240901947021,
+    "last_price": 9.08,
+    "last_date": "2026-12-21"
   },
   "MTIE": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.697809636592865,
-    "last_price": 6.5,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.68999844789505,
+    "last_price": 6.43,
+    "last_date": "2026-12-21"
   },
   "HRHO": {
     "in_position": true,
     "entry_price": 24.61,
     "highest_price": 25.25,
-    "last_prediction": 0.5985968112945557,
-    "last_price": 25.06,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.6045809388160706,
+    "last_price": 24.83,
+    "last_date": "2026-12-21"
   },
   "ORWE": {
     "in_position": true,
     "entry_price": 22.3,
     "highest_price": 23.22,
-    "last_prediction": 0.6206840872764587,
-    "last_price": 23.08,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.6391504406929016,
+    "last_price": 22.72,
+    "last_date": "2026-12-21"
   },
   "JUFO": {
     "in_position": true,
     "entry_price": 20.26,
     "highest_price": 20.48,
-    "last_prediction": 0.6780804395675659,
-    "last_price": 20.05,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.7206144332885742,
+    "last_price": 19.75,
+    "last_date": "2026-12-21"
   },
   "DSCW": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.6556774973869324,
-    "last_price": 1.35,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.66997891664505,
+    "last_price": 1.33,
+    "last_date": "2026-12-21"
   },
   "SUGR": {
     "in_position": true,
     "entry_price": 52.07,
-    "highest_price": 53.0,
-    "last_prediction": 0.6457163095474243,
-    "last_price": 51.8,
-    "last_date": "2026-12-20"
+    "highest_price": 53.74,
+    "last_prediction": 0.5450597405433655,
+    "last_price": 53.0,
+    "last_date": "2026-12-21"
   },
   "ELSH": {
-    "in_position": true,
-    "entry_price": 9.8,
-    "highest_price": 10.49,
-    "last_prediction": 0.7090725898742676,
-    "last_price": 10.05,
-    "last_date": "2026-12-20"
+    "in_position": false,
+    "entry_price": 0.0,
+    "highest_price": 0.0,
+    "last_prediction": 0.6539077162742615,
+    "last_price": 10.74,
+    "last_date": "2026-12-21"
   },
   "RMDA": {
     "in_position": true,
     "entry_price": 4.85,
     "highest_price": 4.94,
-    "last_prediction": 0.6005477905273438,
-    "last_price": 4.87,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.5983307361602783,
+    "last_price": 4.91,
+    "last_date": "2026-12-21"
   },
   "RAYA": {
     "in_position": true,
     "entry_price": 5.76,
-    "highest_price": 5.84,
-    "last_prediction": 0.6941092610359192,
-    "last_price": 5.7,
-    "last_date": "2026-12-20"
+    "highest_price": 5.91,
+    "last_prediction": 0.7042773962020874,
+    "last_price": 5.73,
+    "last_date": "2026-12-21"
   },
   "EEII": {
     "in_position": true,
     "entry_price": 1.9,
     "highest_price": 2.0,
-    "last_prediction": 0.6206272840499878,
-    "last_price": 1.97,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.6269439458847046,
+    "last_price": 1.93,
+    "last_date": "2026-12-21"
   },
   "MPCO": {
-    "in_position": true,
-    "entry_price": 1.87,
-    "highest_price": 2.28,
-    "last_prediction": 0.6431137919425964,
-    "last_price": 2.2,
-    "last_date": "2026-12-20"
+    "in_position": false,
+    "entry_price": 0.0,
+    "highest_price": 0.0,
+    "last_prediction": 0.6699730157852173,
+    "last_price": 2.11,
+    "last_date": "2026-12-21"
   },
   "GBCO": {
     "in_position": true,
     "entry_price": 18.73,
     "highest_price": 18.86,
-    "last_prediction": 0.7541366815567017,
-    "last_price": 18.36,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.7438684701919556,
+    "last_price": 18.62,
+    "last_date": "2026-12-21"
   },
   "TMGH": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.49606698751449585,
-    "last_price": 84.99,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.484641432762146,
+    "last_price": 85.19,
+    "last_date": "2026-12-21"
   },
   "ORHD": {
     "in_position": true,
     "entry_price": 10.15,
     "highest_price": 10.25,
-    "last_prediction": 0.6804561614990234,
-    "last_price": 10.12,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.6706265807151794,
+    "last_price": 10.09,
+    "last_date": "2026-12-21"
   },
   "AMOC": {
     "in_position": true,
     "entry_price": 10.55,
-    "highest_price": 10.74,
-    "last_prediction": 0.6704164147377014,
-    "last_price": 10.72,
-    "last_date": "2026-12-20"
+    "highest_price": 10.96,
+    "last_prediction": 0.6811268925666809,
+    "last_price": 10.78,
+    "last_date": "2026-12-21"
   },
   "FWRY": {
     "in_position": true,
     "entry_price": 17.38,
-    "highest_price": 17.95,
-    "last_prediction": 0.6228913068771362,
-    "last_price": 17.72,
-    "last_date": "2026-12-20"
+    "highest_price": 18.11,
+    "last_prediction": 0.6577633023262024,
+    "last_price": 17.99,
+    "last_date": "2026-12-21"
   },
   "COMI": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.2661365270614624,
-    "last_price": 125.3,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.256056547164917,
+    "last_price": 126.0,
+    "last_date": "2026-12-21"
   },
   "ADIB": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.49880972504615784,
-    "last_price": 45.85,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.4563398063182831,
+    "last_price": 45.78,
+    "last_date": "2026-12-21"
   },
   "PHDC": {
     "in_position": true,
     "entry_price": 10.82,
-    "highest_price": 11.12,
-    "last_prediction": 0.6990755200386047,
-    "last_price": 11.08,
-    "last_date": "2026-12-20"
+    "highest_price": 11.28,
+    "last_prediction": 0.7029761672019958,
+    "last_price": 11.16,
+    "last_date": "2026-12-21"
   },
   "MCQE": {
     "in_position": true,
     "entry_price": 170.1,
     "highest_price": 170.15,
-    "last_prediction": 0.6793140769004822,
-    "last_price": 166.0,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.6808915734291077,
+    "last_price": 164.99,
+    "last_date": "2026-12-21"
   },
   "SKPC": {
     "in_position": false,
     "entry_price": 0.0,
     "highest_price": 0.0,
-    "last_prediction": 0.4391179382801056,
-    "last_price": 14.54,
-    "last_date": "2026-12-20"
+    "last_prediction": 0.41241103410720825,
+    "last_price": 14.5,
+    "last_date": "2026-12-21"
   },
   "EGAL": {
     "in_position": true,
     "entry_price": 269.1,
-    "highest_price": 276.5,
-    "last_prediction": 0.6527491807937622,
-    "last_price": 273.0,
-    "last_date": "2026-12-20"
+    "highest_price": 282.0,
+    "last_prediction": 0.6270850300788879,
+    "last_price": 277.98,
+    "last_date": "2026-12-21"
   },
   "NIPH": {
     "in_position": true,
     "entry_price": 213.53,
-    "highest_price": 218.0,
-    "last_prediction": 0.7474666833877563,
-    "last_price": 215.47,
-    "last_date": "2026-12-20"
+    "highest_price": 229.7,
+    "last_prediction": 0.7852895855903625,
+    "last_price": 222.1,
+    "last_date": "2026-12-21"
   },
   "MPCI": {
     "in_position": true,
     "entry_price": 289.22,
-    "highest_price": 296.95,
-    "last_prediction": 0.7461774945259094,
-    "last_price": 290.0,
-    "last_date": "2026-12-20"
+    "highest_price": 301.89,
+    "last_prediction": 0.7475559115409851,
+    "last_price": 295.61,
+    "last_date": "2026-12-21"
   }
 }
