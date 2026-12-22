@@ -745,5 +745,11 @@
     "exit_price": 269.1,
     "exit_date": "2026-12-16",
     "profit_pct": -2.87
+  },
+  {
+    "symbol": "MPCO",
+    "entry_trend": "↗️",
+    "entry_price": 2.18,
+    "entry_date": "2026-12-22"
   }
 ]
