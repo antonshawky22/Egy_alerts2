@@ -572,7 +572,11 @@
     "entry_price": 23.1,
     "entry_date": "2026-12-13",
     "entry_confidence": 71.54,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 24.02,
+    "exit_date": "2026-12-23",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 3.98
   },
   {
     "symbol": "ISPH",
@@ -846,7 +850,11 @@
     "entry_price": 17.38,
     "entry_date": "2026-12-17",
     "entry_confidence": 74.58,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 17.9,
+    "exit_date": "2026-12-23",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 2.99
   },
   {
     "symbol": "PHDC",
@@ -860,6 +868,10 @@
     "entry_price": 213.53,
     "entry_date": "2026-12-17",
     "entry_confidence": 86.43,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 217.03,
+    "exit_date": "2026-12-23",
+    "exit_reason": "Trailing_Stop",
+    "profit_pct": 1.64
   }
 ]
