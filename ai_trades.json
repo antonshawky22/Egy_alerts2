@@ -786,7 +786,11 @@
     "entry_price": 22.3,
     "entry_date": "2026-12-16",
     "entry_confidence": 83.66,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 23.3,
+    "exit_date": "2026-12-24",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 4.48
   },
   {
     "symbol": "JUFO",
@@ -800,7 +804,11 @@
     "entry_price": 269.1,
     "entry_date": "2026-12-16",
     "entry_confidence": 82.46,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 276.0,
+    "exit_date": "2026-12-24",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 2.56
   },
   {
     "symbol": "SWDY",
@@ -843,7 +851,11 @@
     "entry_price": 10.55,
     "entry_date": "2026-12-17",
     "entry_confidence": 80.74,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 10.98,
+    "exit_date": "2026-12-24",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 4.08
   },
   {
     "symbol": "FWRY",
