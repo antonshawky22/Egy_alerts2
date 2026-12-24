@@ -5,7 +5,7 @@
     "entry_price": null
   },
   "OLFI": {
-    "trend": "🔛",
+    "trend": "🔻",
     "in_position": false,
     "entry_price": null
   },
@@ -20,7 +20,7 @@
     "entry_price": null
   },
   "EAST": {
-    "trend": "↗️",
+    "trend": "🔛",
     "in_position": true,
     "entry_price": 33.53
   },
