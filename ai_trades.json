@@ -627,7 +627,11 @@
     "entry_price": 170.1,
     "entry_date": "2026-12-13",
     "entry_confidence": 82.48,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 167.0,
+    "exit_date": "2026-12-27",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": -1.82
   },
   {
     "symbol": "MPCI",
@@ -761,7 +765,11 @@
     "entry_price": 10.15,
     "entry_date": "2026-12-15",
     "entry_confidence": 75.45,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 10.26,
+    "exit_date": "2026-12-27",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 1.08
   },
   {
     "symbol": "NIPH",
@@ -826,7 +834,11 @@
     "entry_price": 9.09,
     "entry_date": "2026-12-17",
     "entry_confidence": 84.05,
-    "signal_type": "AI_BUY"
+    "signal_type": "AI_BUY",
+    "exit_price": 9.58,
+    "exit_date": "2026-12-27",
+    "exit_reason": "AI_Model_Inversion",
+    "profit_pct": 5.39
   },
   {
     "symbol": "HRHO",
