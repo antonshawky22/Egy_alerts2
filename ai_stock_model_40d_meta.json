@@ -39,64 +39,64 @@
     0,
     1
   ],
-  "trained_at": "2026-12-27T11:27:34+00:00",
+  "trained_at": "2026-12-28T13:42:39+00:00",
   "model_type": "XGBoost",
   "train_ratio": 0.8,
   "purged_sessions": 40,
   "calendar_source": "ai_features_database.json",
   "calendar_symbol": "EGX30",
   "calendar_sessions": 500,
-  "train_start_date": "2024-12-05",
-  "train_end_date": "2026-06-07",
-  "test_start_date": "2026-08-06",
-  "test_end_date": "2026-12-27",
+  "train_start_date": "2024-12-08",
+  "train_end_date": "2026-06-08",
+  "test_start_date": "2026-08-09",
+  "test_end_date": "2026-12-28",
   "train_samples": 8840,
   "test_samples": 2040,
-  "train_positive_rate": 0.5357,
-  "test_positive_rate": 0.275,
+  "train_positive_rate": 0.5362,
+  "test_positive_rate": 0.2784,
   "evaluation": {
-    "roc_auc": 0.6625,
-    "pr_auc": 0.4963,
-    "brier_score": 0.3245,
-    "test_positive_rate": 0.275,
-    "baseline_probability": 0.5357,
-    "baseline_pr_auc": 0.275,
+    "roc_auc": 0.6884,
+    "pr_auc": 0.5225,
+    "brier_score": 0.3227,
+    "test_positive_rate": 0.2784,
+    "baseline_probability": 0.5362,
+    "baseline_pr_auc": 0.2784,
     "baseline_brier_score": 0.2674,
     "brier_better_than_baseline": false,
     "threshold_results": {
       "0.5": {
-        "selected_samples": 1593,
-        "precision": 0.2976,
-        "recall": 0.8449,
-        "f1": 0.4401
+        "selected_samples": 1591,
+        "precision": 0.308,
+        "recall": 0.8627,
+        "f1": 0.4539
       },
       "0.6": {
-        "selected_samples": 1154,
-        "precision": 0.3284,
-        "recall": 0.6756,
-        "f1": 0.442
+        "selected_samples": 1174,
+        "precision": 0.3441,
+        "recall": 0.7113,
+        "f1": 0.4638
       },
       "0.7": {
-        "selected_samples": 825,
-        "precision": 0.4073,
-        "recall": 0.5989,
-        "f1": 0.4848
+        "selected_samples": 847,
+        "precision": 0.4203,
+        "recall": 0.6268,
+        "f1": 0.5032
       },
       "0.8": {
-        "selected_samples": 350,
-        "precision": 0.5257,
-        "recall": 0.328,
-        "f1": 0.404
+        "selected_samples": 391,
+        "precision": 0.5575,
+        "recall": 0.3838,
+        "f1": 0.4546
       }
     }
   },
   "walk_forward_validation": {
     "folds_completed": 3,
     "walk_forward_results_file": "ai_walk_forward_results_40d.csv",
-    "average_roc_auc": 0.5966,
-    "average_pr_auc": 0.6503,
-    "average_brier_score": 0.2527,
-    "average_baseline_brier_score": 0.2488,
+    "average_roc_auc": 0.5923,
+    "average_pr_auc": 0.6508,
+    "average_brier_score": 0.2538,
+    "average_baseline_brier_score": 0.2487,
     "folds_better_than_baseline": 1
   },
   "diagnostics": {
@@ -106,30 +106,30 @@
     "market_regime_distribution": {
       "TRAIN": {
         "BULLISH": {
-          "samples": 5542,
+          "samples": 5541,
           "positive": 2732,
-          "negative": 2810,
-          "success_rate": 0.493
+          "negative": 2809,
+          "success_rate": 0.4931
         },
         "NEUTRAL": {
-          "samples": 1530,
-          "positive": 844,
-          "negative": 686,
-          "success_rate": 0.5516
+          "samples": 1497,
+          "positive": 827,
+          "negative": 670,
+          "success_rate": 0.5524
         },
         "BEARISH": {
-          "samples": 1768,
-          "positive": 1160,
-          "negative": 608,
-          "success_rate": 0.6561
+          "samples": 1802,
+          "positive": 1181,
+          "negative": 621,
+          "success_rate": 0.6554
         }
       },
       "PURGED": {
         "BULLISH": {
-          "samples": 782,
-          "positive": 535,
-          "negative": 247,
-          "success_rate": 0.6841
+          "samples": 816,
+          "positive": 554,
+          "negative": 262,
+          "success_rate": 0.6789
         },
         "NEUTRAL": {
           "samples": 238,
@@ -138,18 +138,18 @@
           "success_rate": 0.7143
         },
         "BEARISH": {
-          "samples": 340,
-          "positive": 252,
-          "negative": 88,
-          "success_rate": 0.7412
+          "samples": 306,
+          "positive": 231,
+          "negative": 75,
+          "success_rate": 0.7549
         }
       },
       "TEST": {
         "BULLISH": {
-          "samples": 680,
-          "positive": 189,
-          "negative": 491,
-          "success_rate": 0.2779
+          "samples": 646,
+          "positive": 170,
+          "negative": 476,
+          "success_rate": 0.2632
         },
         "NEUTRAL": {
           "samples": 306,
@@ -158,189 +158,189 @@
           "success_rate": 0.2124
         },
         "BEARISH": {
-          "samples": 1054,
-          "positive": 307,
-          "negative": 747,
-          "success_rate": 0.2913
+          "samples": 1088,
+          "positive": 333,
+          "negative": 755,
+          "success_rate": 0.3061
         }
       }
     },
     "market_regime_analysis": [
       {
         "group": "BEARISH",
-        "samples": 1054,
-        "actual_success_rate": 0.2913,
-        "average_probability": 0.7339,
-        "precision_50": 0.2962,
-        "recall_50": 0.9967
+        "samples": 1088,
+        "actual_success_rate": 0.3061,
+        "average_probability": 0.7404,
+        "precision_50": 0.3133,
+        "recall_50": 1.0
       },
       {
         "group": "BULLISH",
-        "samples": 680,
-        "actual_success_rate": 0.2779,
-        "average_probability": 0.5461,
-        "precision_50": 0.3268,
-        "recall_50": 0.619
+        "samples": 646,
+        "actual_success_rate": 0.2632,
+        "average_probability": 0.5437,
+        "precision_50": 0.3213,
+        "recall_50": 0.6294
       },
       {
         "group": "NEUTRAL",
         "samples": 306,
         "actual_success_rate": 0.2124,
-        "average_probability": 0.5659,
-        "precision_50": 0.2525,
-        "recall_50": 0.7846
+        "average_probability": 0.5622,
+        "precision_50": 0.2564,
+        "recall_50": 0.7692
       }
     ],
     "stock_analysis": [
       {
         "group": "ABUK",
         "samples": 60,
-        "actual_success_rate": 0.3333,
-        "average_probability": 0.6717,
-        "precision_50": 0.322,
-        "recall_50": 0.95
+        "actual_success_rate": 0.3167,
+        "average_probability": 0.6801,
+        "precision_50": 0.2807,
+        "recall_50": 0.8421
       },
       {
         "group": "ADIB",
         "samples": 60,
         "actual_success_rate": 0.0833,
-        "average_probability": 0.6054,
-        "precision_50": 0.1282,
+        "average_probability": 0.6074,
+        "precision_50": 0.1316,
         "recall_50": 1.0
       },
       {
         "group": "AMOC",
         "samples": 60,
-        "actual_success_rate": 0.6667,
-        "average_probability": 0.7127,
-        "precision_50": 0.6429,
-        "recall_50": 0.9
+        "actual_success_rate": 0.65,
+        "average_probability": 0.7175,
+        "precision_50": 0.6316,
+        "recall_50": 0.9231
       },
       {
         "group": "ATQA",
         "samples": 60,
         "actual_success_rate": 0.4167,
-        "average_probability": 0.6501,
-        "precision_50": 0.2273,
-        "recall_50": 0.4
+        "average_probability": 0.6575,
+        "precision_50": 0.2391,
+        "recall_50": 0.44
       },
       {
         "group": "COMI",
         "samples": 60,
         "actual_success_rate": 0.0,
-        "average_probability": 0.57,
+        "average_probability": 0.5637,
         "precision_50": 0.0,
         "recall_50": 0.0
       },
       {
         "group": "DSCW",
         "samples": 60,
-        "actual_success_rate": 0.0833,
-        "average_probability": 0.6686,
-        "precision_50": 0.0926,
+        "actual_success_rate": 0.1,
+        "average_probability": 0.6729,
+        "precision_50": 0.1132,
         "recall_50": 1.0
       },
       {
         "group": "EAST",
         "samples": 60,
-        "actual_success_rate": 0.4,
-        "average_probability": 0.6133,
-        "precision_50": 0.7059,
+        "actual_success_rate": 0.4167,
+        "average_probability": 0.6365,
+        "precision_50": 0.6944,
         "recall_50": 1.0
       },
       {
         "group": "EEII",
         "samples": 60,
         "actual_success_rate": 0.4,
-        "average_probability": 0.659,
-        "precision_50": 0.5,
-        "recall_50": 0.9167
+        "average_probability": 0.6654,
+        "precision_50": 0.5111,
+        "recall_50": 0.9583
       },
       {
         "group": "EFIH",
         "samples": 60,
-        "actual_success_rate": 0.2333,
-        "average_probability": 0.5918,
-        "precision_50": 0.4667,
+        "actual_success_rate": 0.25,
+        "average_probability": 0.5982,
+        "precision_50": 0.4412,
         "recall_50": 1.0
       },
       {
         "group": "EGAL",
         "samples": 60,
         "actual_success_rate": 0.2833,
-        "average_probability": 0.6663,
+        "average_probability": 0.6677,
         "precision_50": 0.2453,
         "recall_50": 0.7647
       },
       {
         "group": "ELSH",
         "samples": 60,
-        "actual_success_rate": 0.1833,
-        "average_probability": 0.639,
-        "precision_50": 0.2444,
+        "actual_success_rate": 0.2,
+        "average_probability": 0.6347,
+        "precision_50": 0.2927,
         "recall_50": 1.0
       },
       {
         "group": "EMFD",
         "samples": 60,
-        "actual_success_rate": 0.35,
-        "average_probability": 0.6375,
-        "precision_50": 0.1667,
-        "recall_50": 0.3333
+        "actual_success_rate": 0.3333,
+        "average_probability": 0.6443,
+        "precision_50": 0.1591,
+        "recall_50": 0.35
       },
       {
         "group": "ETEL",
         "samples": 60,
         "actual_success_rate": 0.7667,
-        "average_probability": 0.6815,
-        "precision_50": 0.7627,
-        "recall_50": 0.9783
+        "average_probability": 0.6869,
+        "precision_50": 0.7667,
+        "recall_50": 1.0
       },
       {
         "group": "FWRY",
         "samples": 60,
-        "actual_success_rate": 0.0333,
-        "average_probability": 0.5872,
-        "precision_50": 0.0385,
+        "actual_success_rate": 0.05,
+        "average_probability": 0.5957,
+        "precision_50": 0.0566,
         "recall_50": 1.0
       },
       {
         "group": "GBCO",
         "samples": 60,
         "actual_success_rate": 0.15,
-        "average_probability": 0.6198,
-        "precision_50": 0.0909,
-        "recall_50": 0.4444
+        "average_probability": 0.6223,
+        "precision_50": 0.0732,
+        "recall_50": 0.3333
       },
       {
         "group": "HRHO",
         "samples": 60,
-        "actual_success_rate": 0.2333,
-        "average_probability": 0.5142,
-        "precision_50": 0.5833,
+        "actual_success_rate": 0.25,
+        "average_probability": 0.515,
+        "precision_50": 0.6522,
         "recall_50": 1.0
       },
       {
         "group": "ISPH",
         "samples": 60,
         "actual_success_rate": 0.0667,
-        "average_probability": 0.6323,
-        "precision_50": 0.0541,
-        "recall_50": 0.5
+        "average_probability": 0.6373,
+        "precision_50": 0.0833,
+        "recall_50": 0.75
       },
       {
         "group": "JUFO",
         "samples": 60,
-        "actual_success_rate": 0.05,
-        "average_probability": 0.592,
-        "precision_50": 0.0938,
+        "actual_success_rate": 0.0667,
+        "average_probability": 0.5882,
+        "precision_50": 0.1333,
         "recall_50": 1.0
       },
       {
         "group": "MCQE",
         "samples": 60,
         "actual_success_rate": 0.4667,
-        "average_probability": 0.7171,
+        "average_probability": 0.7229,
         "precision_50": 0.4576,
         "recall_50": 0.9643
       },
@@ -348,7 +348,7 @@
         "group": "MPCI",
         "samples": 60,
         "actual_success_rate": 0.6667,
-        "average_probability": 0.7675,
+        "average_probability": 0.7676,
         "precision_50": 0.6667,
         "recall_50": 1.0
       },
@@ -356,15 +356,15 @@
         "group": "MPCO",
         "samples": 60,
         "actual_success_rate": 0.7,
-        "average_probability": 0.6716,
-        "precision_50": 0.64,
-        "recall_50": 0.7619
+        "average_probability": 0.6775,
+        "precision_50": 0.6538,
+        "recall_50": 0.8095
       },
       {
         "group": "MTIE",
         "samples": 60,
         "actual_success_rate": 0.05,
-        "average_probability": 0.6342,
+        "average_probability": 0.6388,
         "precision_50": 0.0682,
         "recall_50": 1.0
       },
@@ -372,7 +372,7 @@
         "group": "NIPH",
         "samples": 60,
         "actual_success_rate": 0.6,
-        "average_probability": 0.7375,
+        "average_probability": 0.7392,
         "precision_50": 0.6,
         "recall_50": 1.0
       },
@@ -380,183 +380,183 @@
         "group": "OIH",
         "samples": 60,
         "actual_success_rate": 0.2667,
-        "average_probability": 0.7171,
-        "precision_50": 0.2281,
-        "recall_50": 0.8125
+        "average_probability": 0.732,
+        "precision_50": 0.2414,
+        "recall_50": 0.875
       },
       {
         "group": "OLFI",
         "samples": 60,
-        "actual_success_rate": 0.0167,
-        "average_probability": 0.6404,
-        "precision_50": 0.0189,
+        "actual_success_rate": 0.0333,
+        "average_probability": 0.6454,
+        "precision_50": 0.0377,
         "recall_50": 1.0
       },
       {
         "group": "ORHD",
         "samples": 60,
-        "actual_success_rate": 0.15,
-        "average_probability": 0.6248,
-        "precision_50": 0.2,
+        "actual_success_rate": 0.1667,
+        "average_probability": 0.6355,
+        "precision_50": 0.2128,
         "recall_50": 1.0
       },
       {
         "group": "ORWE",
         "samples": 60,
-        "actual_success_rate": 0.2667,
-        "average_probability": 0.5802,
-        "precision_50": 0.2889,
-        "recall_50": 0.8125
+        "actual_success_rate": 0.25,
+        "average_probability": 0.5886,
+        "precision_50": 0.2667,
+        "recall_50": 0.8
       },
       {
         "group": "PHDC",
         "samples": 60,
-        "actual_success_rate": 0.05,
-        "average_probability": 0.6276,
-        "precision_50": 0.0882,
+        "actual_success_rate": 0.0667,
+        "average_probability": 0.6323,
+        "precision_50": 0.1176,
         "recall_50": 1.0
       },
       {
         "group": "RAYA",
         "samples": 60,
-        "actual_success_rate": 0.2333,
-        "average_probability": 0.642,
-        "precision_50": 0.3684,
+        "actual_success_rate": 0.25,
+        "average_probability": 0.6514,
+        "precision_50": 0.3571,
         "recall_50": 1.0
       },
       {
         "group": "RMDA",
         "samples": 60,
         "actual_success_rate": 0.1833,
-        "average_probability": 0.6815,
+        "average_probability": 0.6816,
         "precision_50": 0.193,
         "recall_50": 1.0
       },
       {
         "group": "SKPC",
         "samples": 60,
-        "actual_success_rate": 0.1667,
-        "average_probability": 0.6336,
-        "precision_50": 0.0208,
-        "recall_50": 0.1
+        "actual_success_rate": 0.15,
+        "average_probability": 0.6425,
+        "precision_50": 0.0204,
+        "recall_50": 0.1111
       },
       {
         "group": "SUGR",
         "samples": 60,
         "actual_success_rate": 0.3667,
-        "average_probability": 0.6504,
-        "precision_50": 0.2128,
-        "recall_50": 0.4545
+        "average_probability": 0.6619,
+        "precision_50": 0.2245,
+        "recall_50": 0.5
       },
       {
         "group": "SWDY",
         "samples": 60,
         "actual_success_rate": 0.3333,
-        "average_probability": 0.7141,
-        "precision_50": 0.322,
-        "recall_50": 0.95
+        "average_probability": 0.7253,
+        "precision_50": 0.3333,
+        "recall_50": 1.0
       },
       {
         "group": "TMGH",
         "samples": 60,
-        "actual_success_rate": 0.1,
-        "average_probability": 0.6152,
-        "precision_50": 0.1538,
+        "actual_success_rate": 0.1167,
+        "average_probability": 0.6133,
+        "precision_50": 0.1944,
         "recall_50": 1.0
       }
     ],
     "feature_importance": [
       {
-        "feature": "Distance_EMA50_Pct",
-        "importance": 0.0860901
-      },
-      {
         "feature": "Return_50",
-        "importance": 0.08427012
+        "importance": 0.07759787
       },
       {
         "feature": "Market_Volatility",
-        "importance": 0.07279509
+        "importance": 0.07298189
       },
       {
-        "feature": "Market_Momentum",
-        "importance": 0.06929059
-      },
-      {
-        "feature": "Market_Trend",
-        "importance": 0.06723833
-      },
-      {
-        "feature": "Weekly_Trend",
-        "importance": 0.05323508
+        "feature": "Distance_EMA50_Pct",
+        "importance": 0.06834675
       },
       {
         "feature": "Weekly_RSI14",
-        "importance": 0.05288707
+        "importance": 0.0597496
       },
       {
         "feature": "Market_Score",
-        "importance": 0.05044996
+        "importance": 0.05938379
+      },
+      {
+        "feature": "Market_Momentum",
+        "importance": 0.05576419
+      },
+      {
+        "feature": "Weekly_Trend",
+        "importance": 0.05496636
+      },
+      {
+        "feature": "Market_Trend",
+        "importance": 0.05344291
       },
       {
         "feature": "ATR14_Pct",
-        "importance": 0.05015099
+        "importance": 0.05281425
       },
       {
         "feature": "Return_100",
-        "importance": 0.04930066
-      },
-      {
-        "feature": "Return_20",
-        "importance": 0.04327782
-      },
-      {
-        "feature": "Distance_EMA100_Pct",
-        "importance": 0.04130353
+        "importance": 0.05219164
       },
       {
         "feature": "Trend_20_50",
-        "importance": 0.03860071
+        "importance": 0.04592485
       },
       {
-        "feature": "Return_10",
-        "importance": 0.03709769
+        "feature": "Return_20",
+        "importance": 0.04284148
+      },
+      {
+        "feature": "Distance_EMA100_Pct",
+        "importance": 0.04104566
       },
       {
         "feature": "Distance_Resistance20_Pct",
-        "importance": 0.0350333
-      },
-      {
-        "feature": "Distance_EMA20_Pct",
-        "importance": 0.03230233
-      },
-      {
-        "feature": "Trend_50_100",
-        "importance": 0.02945187
+        "importance": 0.03582484
       },
       {
         "feature": "Weekly_Distance_EMA10_Pct",
-        "importance": 0.0279369
+        "importance": 0.03577103
+      },
+      {
+        "feature": "Distance_EMA20_Pct",
+        "importance": 0.03467957
+      },
+      {
+        "feature": "Return_10",
+        "importance": 0.02809561
       },
       {
         "feature": "Distance_Support20_Pct",
-        "importance": 0.02536313
-      },
-      {
-        "feature": "Volume_Ratio20",
-        "importance": 0.02041778
-      },
-      {
-        "feature": "RSI14",
-        "importance": 0.01933542
+        "importance": 0.02725122
       },
       {
         "feature": "Return_5",
-        "importance": 0.01417164
+        "importance": 0.02374477
+      },
+      {
+        "feature": "Trend_50_100",
+        "importance": 0.02305163
+      },
+      {
+        "feature": "RSI14",
+        "importance": 0.02073174
       },
       {
         "feature": "Market_Regime",
-        "importance": 0.0
+        "importance": 0.01847453
+      },
+      {
+        "feature": "Volume_Ratio20",
+        "importance": 0.01532378
       }
     ]
   }
